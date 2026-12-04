@@ -20,7 +20,7 @@ import sys
 import tempfile
 import urllib.request
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "www")  # 主站在 www/
 OUT_DIR = os.path.join(ROOT, "assets", "fonts")
 CACHE = os.path.join(tempfile.gettempdir(), "plex-tc-src")
 BASE_URL = "https://unpkg.com/@ibm/plex-sans-tc@1.1.1/fonts/complete/woff2/hinted"
